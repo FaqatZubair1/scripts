@@ -55,7 +55,7 @@
   <project name="android_vendor_qcom_opensource_dataipa" path="hardware/qcom-caf/sm6375-6.1/dataipa" remote="sedona61" revision="refs/heads/lineage-24.0-6.1" />
 
   <remove-project path="hardware/motorola" optional="true" />
-  <project name="LineageOS/android_hardware_motorola" path="hardware/motorola" remote="github" revision="50e65e5fd3ede70dd6417a9dbfe0ce5d798c626e" />
+  <project name="android_hardware_motorola" path="hardware/motorola" remote="pencil" revision="refs/heads/lineage-24.0-6.1" />
 
   <remove-project path="hardware/samsung_slsi/nfc" optional="true" />
   <project name="LineageOS/android_hardware_samsung_slsi_nfc" path="hardware/samsung_slsi/nfc" remote="github" revision="88490b4408246e6c10ef1a6942844796f66dee5e" />
